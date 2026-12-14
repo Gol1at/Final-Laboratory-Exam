@@ -1,6 +1,6 @@
 #define BLYNK_TEMPLATE_ID "TMPL68bbtSh3l"
 #define BLYNK_TEMPLATE_NAME "Smart Lighting"
-#define BLYNK_AUTH_TOKEN "YaSF8F0HIkrd_K1wEpESv-gwOWIrN9KD"
+#define BLYNK_AUTH_TOKEN ""
 
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
